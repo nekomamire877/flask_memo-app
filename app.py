@@ -3,7 +3,8 @@ from database import init_db, get_all_memos, get_memo, create_memo, update_memo,
 
 app = Flask(__name__)
 
-app.json.ensure_ascii = False # これで日本語がエスケープされなくなる
+# これで日本語がエスケープされなくなる
+app.json.ensure_ascii = False
 
 init_db()
 
